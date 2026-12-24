@@ -70,6 +70,7 @@ You work directly on the page:
   does not just cover it.
 - **Click an empty spot** to add text, a signature or a stamp.
 - **Fill in forms** right where the fields are.
+- **Scan paper** from your printer or scanner straight into a PDF.
 - **Press Ctrl+K** (⌘K on a Mac) to find any of the 58 tools, or any text in the document.
 
 | Select text | Find tools and text |
@@ -77,6 +78,22 @@ You work directly on the page:
 | ![Selected text with the actions redact, highlight and copy](screenshots/selection.png) | ![Search field with results from the document and the tools](screenshots/search.png) |
 | **Fill in forms** | **Dark theme, in German** |
 | ![Form being filled in on the page](screenshots/form.png) | ![Hyperion with the dark theme and German interface](screenshots/dark-german.png) |
+
+### Scanning
+
+Click the scan button next to "Open", pick your scanner and collect the pages, from the glass or the
+document feeder.
+
+![Scan window with three pages from the document feeder](screenshots/scan.png)
+
+| System | Scanners that should work |
+|---|---|
+| Windows | every scanner with a Windows driver, over USB or network |
+| macOS and Linux | scanners on the network that support AirScan (eSCL) |
+
+On macOS and Linux, scanners connected by USB only and many older Brother models do not work.
+Scanning is new in 0.3.0 and has not been tested with many devices. If yours does not work, please
+[open an issue](https://github.com/ChooVault/hyperion-downloads/issues/new) with its model.
 
 There is also:
 
@@ -99,7 +116,9 @@ want them:
 - **More languages for text recognition:** downloaded when you click on one. German and English
   are included.
 
-Neither sends anything about you or your documents. As with any download, the server sees your IP
+Scanning stays on your own network: the pages go straight from the scanner to your computer.
+
+Neither download sends anything about you or your documents. As with any download, the server sees your IP
 address.
 
 ## Good to know
