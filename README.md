@@ -1,4 +1,4 @@
-# Pagewright
+# Hyperion
 
 A PDF app for your desktop that keeps your files on your computer. No account, no upload, no
 tracking. For Windows 11, macOS 13 and later, and Linux.
@@ -26,20 +26,20 @@ the built-in updates, and the source files only contain this page. The Linux ver
 
 ## Install
 
-Windows and macOS show a warning the first time, because Pagewright does not have a paid
+Windows and macOS show a warning the first time, because Hyperion does not have a paid
 developer certificate yet. Only continue if you downloaded the file from this page.
 
 ### Windows
 
 1. Run the downloaded file.
 2. If Windows shows "Windows protected your PC", click "More info", then "Run anyway".
-3. Start Pagewright from the Start menu.
+3. Start Hyperion from the Start menu.
 
 It installs for your user only and needs no admin rights.
 
 ### macOS
 
-1. Open the `.dmg` and drag Pagewright into Applications.
+1. Open the `.dmg` and drag Hyperion into Applications.
 2. Start it once. macOS blocks it.
 3. Go to System Settings, Privacy & Security, scroll down and click "Open Anyway". You only do
    this once.
@@ -49,10 +49,17 @@ It installs for your user only and needs no admin rights.
 Run the line for your file in the folder you downloaded it to:
 
 ```sh
-sudo apt install ./Pagewright_*_amd64.deb        # Debian, Ubuntu, Mint
-sudo dnf install ./Pagewright-*.x86_64.rpm       # Fedora
-chmod +x Pagewright_*.AppImage                   # AppImage, then start it
+sudo apt install ./hyperion-pdf_*_amd64.deb      # Debian, Ubuntu, Mint
+sudo dnf install ./hyperion-pdf-*.x86_64.rpm     # Fedora
+chmod +x hyperion-pdf_*.AppImage                # AppImage, then start it
 ```
+
+### Coming from Pagewright?
+
+Hyperion is the new name of Pagewright. Version 0.1.0 offers the update by itself if you allowed
+it to look for new versions. Your settings, workflows and recent files stay. On Windows and with
+the `.deb` or `.rpm`, Hyperion replaces the old app. On a Mac and with the `.AppImage`, the updated
+file keeps its old name, for example `Pagewright.app`. You can rename it.
 
 ## What it does
 
@@ -69,7 +76,7 @@ You work directly on the page:
 |---|---|
 | ![Selected text with the actions redact, highlight and copy](screenshots/selection.png) | ![Search field with results from the document and the tools](screenshots/search.png) |
 | **Fill in forms** | **Dark theme, in German** |
-| ![Form being filled in on the page](screenshots/form.png) | ![Pagewright with the dark theme and German interface](screenshots/dark-german.png) |
+| ![Form being filled in on the page](screenshots/form.png) | ![Hyperion with the dark theme and German interface](screenshots/dark-german.png) |
 
 There is also:
 
@@ -84,7 +91,7 @@ The interface is in English and German. Importing Word, Excel and PowerPoint fil
 
 ## Your files stay with you
 
-Pagewright works without an internet connection. It goes online for two things, and only if you
+Hyperion works without an internet connection. It goes online for two things, and only if you
 want them:
 
 - **Updates:** it asks on first start whether it may look for new versions. If you say yes, it
@@ -105,5 +112,5 @@ address.
 ## Something not working?
 
 [Open an issue](https://github.com/ChooVault/pagewright-downloads/issues/new) and say which system
-you use, which version of Pagewright, and what you did. Issues are public, so please do not attach
+you use, which version of Hyperion, and what you did. Issues are public, so please do not attach
 private documents.
