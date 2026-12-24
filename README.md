@@ -3,13 +3,13 @@
 A PDF app for your desktop that keeps your files on your computer. No account, no upload, no
 tracking. For Windows 11, macOS 13 and later, and Linux.
 
-### [Download the latest version](https://github.com/ChooVault/pagewright-downloads/releases/latest)
+### [Download the latest version](https://github.com/ChooVault/hyperion-downloads/releases/latest)
 
 ![Retyping a line directly on the page, with notes about the document in the margin](screenshots/page.png)
 
 ## Which file do I need?
 
-Open the [download page](https://github.com/ChooVault/pagewright-downloads/releases/latest) and
+Open the [download page](https://github.com/ChooVault/hyperion-downloads/releases/latest) and
 pick the file for your system under "Assets":
 
 | Your computer | File that ends in |
@@ -111,6 +111,6 @@ address.
 
 ## Something not working?
 
-[Open an issue](https://github.com/ChooVault/pagewright-downloads/issues/new) and say which system
+[Open an issue](https://github.com/ChooVault/hyperion-downloads/issues/new) and say which system
 you use, which version of Hyperion, and what you did. Issues are public, so please do not attach
 private documents.
