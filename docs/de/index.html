@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Hyperion PDF-App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PDFs auf dem eigenen Rechner bearbeiten, unterschreiben und schwärzen. Kein Upload, kein Konto. Für Windows, macOS und Linux.">
+<meta property="og:title" content="Hyperion: PDFs bearbeiten, unterschreiben und schwärzen, ohne Upload">
+<meta property="og:description" content="Eine PDF-App, bei der deine Dateien auf deinem Rechner bleiben. Für Windows, macOS und Linux.">
+<link rel="canonical" href="https://choovault.github.io/hyperion-downloads/de/"><link rel="alternate" hreflang="en" href="https://choovault.github.io/hyperion-downloads/"><link rel="alternate" hreflang="de" href="https://choovault.github.io/hyperion-downloads/de/"><meta property="og:url" content="https://choovault.github.io/hyperion-downloads/de/"><meta property="og:image" content="https://choovault.github.io/hyperion-downloads/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+
+<header class="night">
+  <nav aria-label="Hauptmenü">
+    <a class="brand" href="#main"><svg viewBox="50 130 412 252" aria-hidden="true"><path d="M70 256A186 54 0 0 1 442 256" transform="rotate(-20 256 256)" fill="none" stroke="#F6F4EE" stroke-width="25" stroke-linecap="round"/><circle cx="256" cy="256" r="115.25" fill="#1E2350"/><circle cx="256" cy="256" r="104" fill="#F6F4EE"/><path d="M70 256A186 54 0 0 0 442 256" transform="rotate(-20 256 256)" fill="none" stroke="#1E2350" stroke-width="55"/><path d="M70 256A186 54 0 0 0 442 256" transform="rotate(-20 256 256)" fill="none" stroke="#F6F4EE" stroke-width="25" stroke-linecap="round"/></svg>Hyperion</a>
+    <span class="links">
+      <a href="#page">Auf der Seite</a>
+      <a href="#redact">Schwärzen</a>
+      <a href="#tools">Werkzeuge</a>
+      <a href="#privacy">Datenschutz</a>
+    </span>
+    <a class="lang" href="../index.html" lang="en" hreflang="en">English</a>
+  </nav>
+  <div class="hero" id="main">
+    <canvas id="saturn" role="img" aria-label="Der Saturn. Seine Ringe bestehen aus Papierblättern."></canvas>
+    <div class="pitch">
+      <h1>PDFs bearbeiten, unterschreiben und schwärzen, ohne sie hochzuladen</h1>
+      <p>Hyperion ist eine PDF-App, die auf deinem Rechner läuft. Genau da bleiben auch deine Dateien. Ohne Konto, und es geht auch ganz ohne Internet.</p>
+      <a class="get" id="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/Hyperion_0.3.4_x64-setup.exe"
+         data-mac="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/Hyperion_0.3.4_universal.dmg" data-label-mac="Für den Mac laden" data-note-mac="52 MB, macOS 13 oder neuer"
+         data-label-linux="Für Linux laden" data-note-linux="deb, rpm oder AppImage"
+         data-label-phone="Zu den Downloads" data-note-phone="Für Rechner mit Windows, macOS oder Linux"><b>Für Windows laden</b><span>21 MB, Windows 11</span></a>
+      <p class="also">Version 0.3.4. <a href="#download">Windows, Mac und Linux</a></p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="paper horizon" id="page">
+  <div class="wrap">
+    <h2>Klick auf die Seite und leg los</h2>
+    <p class="lead">Du arbeitest direkt im Dokument. Den Rest findet die Leiste unten.</p>
+    <div class="viewer">
+      <div class="tabs" role="tablist" aria-label="Was Hyperion kann">
+        <button role="tab" id="t-page" aria-controls="shot" aria-selected="true" data-alt="Eine Zeile in einem Brief wird direkt auf der Seite geändert"><b>Zeile umschreiben</b><span>Anklicken und tippen. Schrift und Größe bleiben, und du siehst, wie viele Millimeter noch frei sind.</span></button>
+        <button role="tab" id="t-selection" aria-controls="shot" aria-selected="false" data-alt="Markierter Text mit den Aktionen Schwärzen, Markieren und Kopieren"><b>Text markieren</b><span>Schwärzen, hervorheben oder kopieren. Nur hier oder überall, wo es vorkommt.</span></button>
+        <button role="tab" id="t-form" aria-controls="shot" aria-selected="false" data-alt="Ein Formular wird auf der Seite ausgefüllt"><b>Ausfüllen und unterschreiben</b><span>Direkt in die Felder tippen. Für die Unterschrift auf eine freie Stelle klicken.</span></button>
+        <button role="tab" id="t-search" aria-controls="shot" aria-selected="false" data-alt="Das Suchfeld mit Treffern aus Dokument und Werkzeugen"><b>Einmal suchen</b><span>Strg+K, am Mac ⌘K, findet jedes Werkzeug und jeden Text im Dokument.</span></button>
+        <button role="tab" id="t-scan" aria-controls="shot" aria-selected="false" data-alt="Das Scanfenster mit drei Seiten"><b>Papier einscannen</b><span>Vom Glas oder aus dem Einzug in ein PDF. Danach lässt sich der Text erkennen.</span></button>
+      </div>
+      <div class="shot" id="shot" role="tabpanel" aria-labelledby="t-page"><img id="shotimg" data-root="../" src="../img/page-1800.webp" srcset="../img/page-900.webp 900w, ../img/page-1800.webp 1800w" sizes="(max-width: 900px) 94vw, 800px" width="1800" height="1165" alt="Eine Zeile in einem Brief wird direkt auf der Seite geändert"></div>
+    </div>
+    <p class="fine">Jede Änderung geht mit Strg+Z zurück. Auf die Festplatte kommt erst etwas, wenn du speicherst, und das Original wird nie ohne Rückfrage überschrieben.</p>
+  </div>
+</section>
+
+<section class="haze" id="redact">
+  <div class="wrap">
+    <h2>Zieh die schwarzen Balken ab</h2>
+    <p class="lead">Viele schwärzen, indem sie einen schwarzen Kasten über den Text malen. Der Text steckt dann weiter in der Datei, und jeder kann ihn herauskopieren. Hyperion löscht ihn.</p>
+    <div class="sheets">
+      <figure>
+        <div class="sheet"><p>Bitte überweisen Sie die erste Rate von 6.200,00 € auf dieses Konto:</p><p class="iban">IBAN <span class="spot"><span class="under">DE89 3704 0044 0532 0130 00</span><button class="bar" aria-label="Balken abziehen: schwarzer Kasten"></button></span></p><p>Mit freundlichen Grüßen</p></div>
+        <figcaption><b>Schwarzer Kasten darüber</b><span aria-live="polite" data-after="Die Kontonummer war die ganze Zeit da.">Sieht geschwärzt aus.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="sheet"><p>Bitte überweisen Sie die erste Rate von 6.200,00 € auf dieses Konto:</p><p class="iban">IBAN <span class="spot"><span class="under gone" aria-hidden="true"></span><button class="bar" aria-label="Balken abziehen: mit Hyperion geschwärzt"></button></span></p><p>Mit freundlichen Grüßen</p></div>
+        <figcaption><b>Mit Hyperion geschwärzt</b><span aria-live="polite" data-after="Da ist nichts mehr.">Sieht genauso aus.</span></figcaption>
+      </figure>
+    </div>
+    <p class="fine">Eine Vorführung mit einer Beispielnummer. In der App geht das auch mit Bildern und Scans. Die Suche nach Begriffen, IBANs, E-Mail-Adressen oder Telefonnummern findet sie auch in Metadaten, Lesezeichen und Kommentaren.</p>
+  </div>
+</section>
+
+<section class="paper" id="tools">
+  <div class="wrap">
+    <div class="toolhead">
+      <h2>58 Werkzeuge, ein Suchfeld</h2>
+      <div><input id="q" type="search" autocomplete="off" placeholder="Was hast du vor?" aria-label="Werkzeuge durchsuchen" aria-describedby="hit">
+      <p id="hit" aria-live="polite" data-none="Dafür gibt es kein Werkzeug." data-idle="Probier „kleiner“, „querformat“ oder „tabelle“."></p></div>
+    </div>
+    <div class="tools" id="list"><div><h3>Seiten</h3><ul><li data-s="Ordnet Seiten zum Falten und Heften an." data-k="heft falten rückendrahtheftung ausschießen a5 heft">Broschüre</li><li data-s="Dreht ausgewählte Seiten um 90, 180 oder 270 Grad." data-k="rotieren umdrehen querformat hochformat kippen">Drehen</li><li data-s="Hängt alle Seiten untereinander auf eine Seite." data-k="endlos zusammenhängend untereinander scrollen">Eine lange Seite</li><li data-s="Fügt leere Seiten an einer Stelle ein." data-k="leere seite vakat platzhalter einfügen">Leerseiten einfügen</li><li data-s="Setzt 2 bis 16 Seiten verkleinert auf ein Blatt." data-k="n-up 2 auf 1 4 auf 1 handout nutzen verkleinert drucken">Mehrere Seiten pro Blatt</li><li data-s="Neue Seitenreihenfolge per Ziehen oder als Liste." data-k="sortieren reihenfolge umsortieren verschieben umkehren">Seiten anordnen</li><li data-s="Fügt Kopien gewählter Seiten ein." data-k="kopieren verdoppeln vervielfältigen">Seiten duplizieren</li><li data-s="Speichert gewählte Seiten als neue Datei." data-k="herausziehen kopieren auskoppeln einzelne seiten">Seiten extrahieren</li><li data-s="Entfernt die gewählten Seiten." data-k="entfernen rauswerfen weg">Seiten löschen</li><li data-s="Bringt Seiten auf ein Papierformat." data-k="format skalieren a4 letter papierformat vergrößern verkleinern">Seitengröße ändern</li><li data-s="Teilt das Dokument in mehrere Dateien." data-k="aufteilen trennen zerlegen auftrennen seitenbereich">Teilen</li><li data-s="Legt Seiten eines anderen PDFs über oder unter die Seiten." data-k="briefpapier hintergrund unterlegen stempel vordruck">Überlagern</li><li data-s="Hängt weitere PDFs an das offene Dokument an." data-k="zusammenführen verbinden kombinieren anhängen vereinen">Zusammenfügen</li><li data-s="Schneidet Ränder ab, von Hand oder automatisch." data-k="beschneiden ränder rand entfernen auto zuschnitt trimmen">Zuschneiden</li></ul></div><div><h3>Bearbeiten</h3><ul><li data-s="Ein Bild oder Logo auf die Seite setzen." data-k="bild logo foto einfügen grafik">Bild hinzufügen</li><li data-s="Rechteck, Ellipse, Linie oder Pfeil auf die Seite setzen." data-k="formen rechteck kreis ellipse pfeil linie einkreisen">Formen</li><li data-s="Die Felder eines PDF-Formulars ausfüllen." data-k="formular ausfüllen felder antrag ankreuzen">Formular ausfüllen</li><li data-s="Feldinhalte und Anmerkungen fest in die Seite übernehmen." data-k="flach fixieren formular abschließen reduzieren">Formular flach machen</li><li data-s="Aus einem gewöhnlichen PDF ein ausfüllbares Formular machen." data-k="formular erstellen formularfeld textfeld kontrollkästchen auswahlliste">Formularfelder anlegen</li><li data-s="Text oben und unten auf jede Seite setzen." data-k="kopfzeile fußzeile fusszeile briefkopf datum">Kopf- und Fußzeile</li><li data-s="Lesezeichen anlegen, umbenennen, ordnen oder löschen." data-k="lesezeichen inhaltsverzeichnis gliederung kapitel navigation">Lesezeichen</li><li data-s="Titel, Autor, Betreff und Stichwörter ändern oder alles entfernen." data-k="eigenschaften titel autor dokumentinfo stichwörter datenschutz">Metadaten</li><li data-s="Eine Notiz an eine Stelle der Seite heften." data-k="notiz kommentar anmerkung haftnotiz bemerkung">Notiz</li><li data-s="Seiten nummerieren." data-k="seitenzahlen nummerieren paginieren seitennummer">Seitenzahlen</li><li data-s="Einen Stempel wie GENEHMIGT oder ENTWURF aufsetzen." data-k="stempel genehmigt entwurf vertraulich erledigt eingegangen">Stempel</li><li data-s="Neuen Text auf die Seite schreiben." data-k="text schreiben beschriften eintragen ausfüllen">Text hinzufügen</li><li data-s="Text farbig hervorheben, unter- oder durchstreichen." data-k="markieren textmarker hervorheben unterstreichen durchstreichen">Text markieren</li><li data-s="Vorhandenen Text suchen und an Ort und Stelle ersetzen." data-k="text ändern ersetzen korrigieren tippfehler suchen und ersetzen">Text ändern</li><li data-s="Eine gezeichnete, getippte oder eingescannte Unterschrift auf die Seite setzen." data-k="unterschrift unterschreiben signatur handschrift paraphe">Unterschrift einsetzen</li><li data-s="Text oder Bild halbtransparent über jede Seite legen." data-k="wasserzeichen entwurf vertraulich kopie muster">Wasserzeichen</li><li data-s="Freihand auf der Seite zeichnen." data-k="zeichnen freihand stift kritzeln unterschrift">Zeichnen</li></ul></div><div><h3>Schützen und signieren</h3><ul><li data-s="Entfernt Skripte, Anhänge, Metadaten, Weblinks und Kommentare, bevor du ein Dokument weitergibst." data-k="bereinigen säubern javascript anhänge metadaten datenschutz weitergeben veröffentlichen">Bereinigen</li><li data-s="Mit einem Zertifikat (.p12/.pfx) fälschungssicher signieren." data-k="signieren signatur zertifikat digitale signatur pades unterschreiben">Digital signieren</li><li data-s="Entfernt Passwort und Einschränkungen. Das Passwort muss bekannt sein." data-k="passwort entfernen entschlüsseln entsperren kennwort löschen">Schutz entfernen</li><li data-s="Setzt ein Passwort zum Öffnen und schränkt Rechte ein (AES-256)." data-k="passwort verschlüsseln kennwort sperren rechte berechtigungen drucken verbieten">Schützen</li><li data-s="Entfernt Text, Bilder und Grafik unter markierten Bereichen oder gefundenen Stellen endgültig aus der Datei." data-k="schwärzen zensieren unkenntlich datenschutz dsgvo personendaten iban anonymisieren">Schwärzen</li><li data-s="Ob digitale Signaturen unversehrt sind und wer unterschrieben hat." data-k="signatur prüfen validieren echtheit zertifikat">Signaturen prüfen</li></ul></div><div><h3>Umwandeln</h3><ul><li data-s="Speichert Seiten als PNG, JPG, WebP oder TIFF." data-k="pdf zu jpg pdf zu png bild screenshot rastern exportieren">Als Bilder speichern</li><li data-s="Text, Markdown oder HTML mit Überschriften, Listen und Tabellen." data-k="pdf zu txt markdown html text herausholen webseite">Als Text speichern</li><li data-s="Fügt Fotos und Scans als neue Seiten ein. PDFs aus Bildern entstehen auch beim Öffnen von Bilddateien." data-k="jpg zu pdf png zu pdf foto scan bild">Bilder als Seiten einfügen</li><li data-s="Eine Folie pro Seite (.pptx), mit LibreOffice." data-k="pdf zu pptx präsentation folien">In PowerPoint umwandeln</li><li data-s="Macht aus dem PDF ein bearbeitbares Word-Dokument (.docx)." data-k="pdf zu word docx bearbeiten doc">In Word umwandeln</li><li data-s="Macht das Dokument zu PDF/A-2b für die Langzeitarchivierung." data-k="archivieren langzeit gobd behörde pdfa pdf/a-2b">PDF/A (Archiv)</li><li data-s="Findet Tabellen und speichert sie als Excel oder CSV." data-k="pdf zu excel xlsx csv tabelle kalkulation">Tabellen nach Excel</li></ul></div><div><h3>Scans und Dateigröße</h3><ul><li data-s="Richtet schief gescannte Seiten gerade aus, auf Wunsch auch kopfstehende." data-k="schief gerade deskew ausrichten kopfüber drehen scan">Begradigen</li><li data-s="Speichert die eingebetteten Bilder als Dateien." data-k="fotos herausholen grafiken bilder speichern">Bilder extrahieren</li><li data-s="Findet mehrere Fotos auf einer gescannten Seite und speichert jedes gerade als eigenes Bild." data-k="fotos bilder scan mehrere ausschneiden flachbett trennen">Fotos aus Scan ausschneiden</li><li data-s="Linearisiert die Datei, damit Browser die erste Seite sofort zeigen." data-k="linearisieren schnelle webanzeige web streaming">Für das Web optimieren</li><li data-s="Wandelt Text, Grafik und Bilder in Grautöne um." data-k="schwarzweiß schwarz weiß grau farbe entfernen toner sparen">Graustufen</li><li data-s="Macht die Datei kleiner, nie größer." data-k="verkleinern dateigröße optimieren kleiner machen mail anhang">Komprimieren</li><li data-s="Findet leere Seiten, z. B. Rückseiten im Scan, und entfernt sie." data-k="leere seiten weiße seiten rückseiten scan aufräumen">Leerseiten entfernen</li><li data-s="Baut die innere Struktur neu auf." data-k="kaputt beschädigt defekt lässt sich nicht öffnen fehler">Reparieren</li><li data-s="Hellt grauen Hintergrund auf, entfernt Staubpunkte und dunkle Scannerränder." data-k="scan flecken punkte staub rand hintergrund aufhellen säubern">Scans aufräumen</li><li data-s="Macht gescannte Seiten durchsuchbar und Text kopierbar." data-k="ocr texterkennung durchsuchbar scan text erkennen tesseract">Texterkennung (OCR)</li></ul></div><div><h3>Hineinschauen</h3><ul><li data-s="Was die Datei erlaubt: drucken, kopieren, ändern." data-k="rechte erlaubt drucken erlaubt kopierschutz">Berechtigungen anzeigen</li><li data-s="Version, Größen, Metadaten, Struktur und Schutz auf einen Blick." data-k="eigenschaften details pdf version informationen">Dokumentinfo</li><li data-s="Welche Schriften verwendet werden und ob sie eingebettet sind." data-k="schriftarten fonts eingebettet druckerei">Schriften</li><li data-s="Zwei Fassungen vergleichen: geänderte Wörter und Stellen, nebeneinander markiert." data-k="vergleich unterschiede änderungen fassung version diff abgleichen">Vergleichen</li></ul></div></div>
+    <p class="fine">Werkzeuge lassen sich zu Abläufen verketten, auf einen ganzen Stapel Dateien anwenden oder von einem überwachten Ordner starten, sobald dort eine neue Datei landet. Für Word, Excel und PowerPoint brauchst du LibreOffice, das kostet nichts.</p>
+  </div>
+</section>
+
+<section class="night" id="privacy">
+  <div class="wrap">
+    <h2>Ins Internet geht es für zwei Dinge, und nur wenn du Ja sagst</h2>
+    <div class="two">
+      <div><h3>Neue Versionen</h3><p>Beim ersten Start fragt Hyperion, ob es nach Updates schauen darf. Dafür lädt es eine kleine Datei von GitHub und schickt nichts über dich oder deine Dokumente mit.</p></div>
+      <div><h3>Weitere Sprachen für Scans</h3><p>Texterkennung für Deutsch und Englisch ist dabei. Jede andere Sprache wird geladen, wenn du sie anklickst.</p></div>
+    </div>
+    <dl>
+      <div><dt>Was GitHub sieht</dt><dd>Deine IP-Adresse, wie bei jedem Download.</dd></div>
+      <div><dt>Was auf deinem Rechner bleibt</dt><dd>Deine Einstellungen, Abläufe und eine Liste der letzten 30 geöffneten Dateien. Die Liste kannst du leeren oder abschalten.</dd></div>
+      <div><dt>Passwörter</dt><dd>Werden nie gespeichert.</dd></div>
+      <div><dt>Scannen</dt><dd>Die Seiten gehen vom Scanner über dein eigenes Netz oder Kabel auf deinen Rechner.</dd></div>
+      <div><dt>Diese Website</dt><dd>Keine Cookies, keine Statistik, nichts von fremden Servern. Sie liegt bei GitHub, dort wird deine IP-Adresse protokolliert.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="paper" id="limits">
+  <div class="wrap split">
+    <h2>Was noch nicht geht</h2>
+    <ul>
+      <li>Text ändern geht zeilenweise. Der Rest des Absatzes rückt nicht nach.</li>
+      <li>Text in einem Scan lässt sich schwärzen, aber nicht umschreiben.</li>
+      <li>Digitale Signaturen haben keinen Zeitstempel von einem externen Dienst.</li>
+      <li>Scannen ist noch nicht mit vielen Geräten ausprobiert. Am Mac und unter Linux gehen die meisten reinen USB-Scanner nicht.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<section class="night land" id="download">
+  <div class="wrap">
+    <h2>Hyperion 0.3.4 laden</h2>
+    <p class="lead">Windows und macOS warnen beim ersten Mal, weil Hyperion noch kein kostenpflichtiges Entwicklerzertifikat hat. So kommst du daran vorbei.</p>
+    <div class="systems">
+      <article id="os-win"><h3>Windows 11</h3><a class="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/Hyperion_0.3.4_x64-setup.exe"><b>Laden</b><span>exe, 21 MB</span></a>
+        <ol><li>Datei starten.</li><li>Kommt „Der Computer wurde durch Windows geschützt“, auf „Weitere Informationen“ klicken, dann auf „Trotzdem ausführen“.</li><li>Hyperion im Startmenü öffnen.</li></ol><p>Ohne Administratorrechte.</p></article>
+      <article id="os-mac"><h3>macOS 13 oder neuer</h3><a class="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/Hyperion_0.3.4_universal.dmg"><b>Laden</b><span>dmg, 52 MB</span></a>
+        <ol><li>Hyperion in „Programme“ ziehen und einmal starten. macOS blockiert es.</li><li>Systemeinstellungen, „Datenschutz & Sicherheit“ öffnen und nach unten scrollen.</li><li>„Dennoch öffnen“ anklicken.</li></ol><p>Für Apple-Chips und Intel.</p></article>
+      <article id="os-linux"><h3>Linux</h3>
+        <a class="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/hyperion-pdf_0.3.4_amd64.deb"><b>deb</b><span>Debian 12+, Ubuntu 22.04+, Mint, 36 MB</span></a>
+        <a class="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/hyperion-pdf-0.3.4-1.x86_64.rpm"><b>rpm</b><span>Fedora, 36 MB</span></a>
+        <a class="get" href="https://github.com/ChooVault/hyperion-downloads/releases/download/v0.3.4/hyperion-pdf_0.3.4_amd64.AppImage"><b>AppImage</b><span>alles andere, 111 MB</span></a>
+        <p>64 Bit, Intel oder AMD. Das AppImage vor dem Start ausführbar machen.</p></article>
+    </div>
+  </div>
+  <footer class="wrap">
+    <p>Die App heißt nach einem Saturnmond, der auf seiner Bahn taumelt, statt sich gleichmäßig zu drehen.</p>
+    <p><a href="https://github.com/ChooVault/hyperion-downloads/releases">Alle Versionen</a> <a href="https://github.com/ChooVault/hyperion-downloads/issues">Problem melden</a> <a href="../index.html" lang="en">English</a></p>
+    <p>© 2026 Hyperion</p>
+  </footer>
+</section>
+<script src="../site.js"></script>
+</body>
+</html>
